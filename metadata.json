@@ -1,0 +1,6 @@
+{
+  "name": "Portafolio Personal",
+  "description": "Portafolio personal de programación de Luís Ramón Pérez Álvarez, estudiante de programación y desarrollador en formación.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
